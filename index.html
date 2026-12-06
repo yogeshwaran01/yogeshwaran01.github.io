@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b0d0f">
+  <meta name="theme-color" content="#eee5d2">
   <meta name="author" content="Yogeshwaran R">
   <meta name="description" content="Yogeshwaran R — software engineer building useful products, developer tools and open-source software.">
   <meta property="og:type" content="website">
@@ -13,14 +13,14 @@
   <title>Yogeshwaran R — Software Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    :root{color-scheme:dark;--bg:#0b0d0f;--panel:#111518;--text:#e8eeeb;--muted:#929e99;--line:#27312d;--accent:#b8f36b;--max:1080px}
+    :root{color-scheme:light;--bg:#eee5d2;--panel:#f7f0e2;--text:#24251f;--muted:#68675d;--line:#b9ad96;--accent:#c6532d;--max:1080px}
     *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
-    body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
     a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
     .wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
-    .mono,.eyebrow,.nav a,.tag,.section-index{font-family:"DM Mono",monospace}
+    .mono,.eyebrow,.nav a,.tag,.section-index{font-family:"IBM Plex Mono",monospace}
     .topbar{position:sticky;top:0;z-index:10;background:rgba(11,13,15,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
     .nav{height:70px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.06em;font-size:19px}.brand span{color:var(--accent)}
     .navlinks{display:flex;gap:28px}.nav a{font-size:11px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}.nav a:hover{color:var(--accent)}
@@ -47,6 +47,35 @@
     @media(max-width:700px){.wrap{width:min(100% - 32px,var(--max))}.nav{height:62px}.navlinks{gap:13px}.nav a{font-size:9px}.hero{padding:82px 0 70px}.hero:after{right:-300px}.hero-note{margin-top:48px}section{padding:58px 0}.head{display:block}.sub{margin-top:14px}.projects,.about-grid,.writing{grid-template-columns:1fr}.about-grid{gap:28px}.contact{align-items:flex-start;flex-direction:column}footer{flex-direction:column}}
     @media(max-width:420px){.navlinks{gap:9px}.navlinks a{font-size:8px}.brand{font-size:16px}.project{padding:20px}}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+    /* Vintage computer / printed zine treatment */
+    body{background-color:var(--bg);background-image:radial-gradient(rgba(57,48,34,.12) .7px,transparent .7px);background-size:5px 5px}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:20;opacity:.12;background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(70,55,35,.12) 4px)}
+    .topbar{background:rgba(238,229,210,.94);backdrop-filter:blur(10px);border-bottom:2px solid var(--text)}
+    .brand{font-family:"IBM Plex Mono",monospace;letter-spacing:-.1em}.brand span{color:var(--accent)}
+    .nav a{color:var(--muted);font-weight:500}.nav a:hover{color:var(--accent)}
+    .hero{padding-top:105px;padding-bottom:90px}
+    .hero:after{width:360px;height:360px;border:2px dashed rgba(198,83,45,.28);box-shadow:0 0 0 18px rgba(198,83,45,.035),0 0 0 38px rgba(198,83,45,.025);border-radius:50%;transform:rotate(-12deg)}
+    .eyebrow,.section-index{color:var(--accent);font-weight:600}
+    h1{font-family:"IBM Plex Mono",monospace;font-weight:600;letter-spacing:-.085em;text-transform:uppercase}
+    h1 em{color:var(--accent);font-style:normal}
+    .intro{color:var(--muted)}
+    .hero-note{color:var(--muted);border-top:1px dashed var(--line);padding-top:15px;display:inline-block}
+    section{border-top:2px solid var(--text)}
+    h2{font-family:"IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:-.07em}
+    .project,.article,.contact{background:var(--panel);border:1.5px solid var(--text);border-radius:0;box-shadow:4px 4px 0 rgba(36,37,31,.16)}
+    .project:hover{border-color:var(--accent);transform:translate(-2px,-2px);box-shadow:7px 7px 0 rgba(198,83,45,.18)}
+    .project h3,.article h3{font-family:"IBM Plex Mono",monospace;letter-spacing:-.04em}
+    .project p,.article p,.sub,.copy,.contact p{color:var(--muted)}
+    .tag{color:var(--text);border:1px dashed var(--line);border-radius:0;background:rgba(198,83,45,.045)}
+    .button{border:1.5px solid var(--text);border-radius:0;box-shadow:3px 3px 0 var(--text);font-family:"IBM Plex Mono",monospace;text-transform:uppercase;font-size:11px;letter-spacing:.025em}
+    .button.primary{background:var(--accent);color:#fff8eb;border-color:var(--text)}
+    .button:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--accent)}
+    .principle{border-left:3px solid var(--accent);color:var(--text);font-family:"IBM Plex Mono",monospace}
+    .contact{box-shadow:6px 6px 0 rgba(36,37,31,.18)}
+    footer{border-top:1px dashed var(--line);margin-top:30px}
+    @media(max-width:700px){.hero{padding-top:78px}.hero:after{right:-280px}.project,.article{box-shadow:3px 3px 0 rgba(36,37,31,.15)}}
+
   </style>
 </head>
 <body>
